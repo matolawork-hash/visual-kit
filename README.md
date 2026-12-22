@@ -14,8 +14,6 @@ Universal art-direction and visual-specification skill for AI-assisted video pro
 
 ## 📁 Repository Structure
 
-```text
-visual-kit/
 ├── SKILL.md                          # Core instructions, auto-execution protocol & output format
 └── references/
     ├── long-form-and-styles.md       # Act-based batching, aspect ratios & style mapping
