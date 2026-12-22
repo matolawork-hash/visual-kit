@@ -14,7 +14,11 @@ Universal art-direction and visual-specification skill for AI-assisted video pro
 
 ## 📁 Repository Structure
 
+```text
+.
 ├── SKILL.md                          # Core instructions, auto-execution protocol & output format
+├── LICENSE
+├── README.md
 └── references/
     ├── long-form-and-styles.md       # Act-based batching, aspect ratios & style mapping
     ├── motion-and-storyboard.md      # Motion vocabulary, clip vs. still realism & asset hygiene
@@ -23,7 +27,7 @@ Universal art-direction and visual-specification skill for AI-assisted video pro
 
 ## 🚀 Installation
 
-Copy or symlink the `visual-kit/` directory into your agent's skills folder:
+Clone or copy this repository directly into your agent's skills folder:
 
 ```bash
 # Example (Linux / WSL2 / macOS)
