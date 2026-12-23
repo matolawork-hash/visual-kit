@@ -29,6 +29,9 @@ When this skill is triggered, execute this pipeline automatically in one pass:
 ## Core Principles
 1. **Token-efficient by default:** Return concise, structured specifications. Expand into full scripts, multi-scene batches, or technical notes only when requested.
 2. **Neutral & portable:** Never hardcode machine-specific paths. Adapt tool suggestions to what is available in the user's workspace.
+3. **Layer deduplication:** Remove any object assigned to `layers/` (e.g., calendar, timer, cards, phone, book) from image/img2img prompts to prevent duplicate rendering.
+4. **Base & cutout hygiene:** Separate initial base (`shot1_base.png`), cleaned base (`desk_tidy.png`), and cutout/inpainted `layers/` (include background inpainting behind removed subjects/props).
+5. **VO & caption sync:** Align on-screen captions and VO phrasing before emitting manifests; note any unverified reference files instead of assuming fallback chains.
 
 ## Execution Routing (Paid vs. Free/Local Fallback)
 `visual-kit` outputs **instructions**, not automatic API calls. Always keep prompts reusable across both lanes:
